@@ -1,0 +1,23 @@
+timestamp,pipeline,source_tables,target_table,source_rows,output_rows,status,message
+2026-06-30 22:41:43,DWH,DWH_RESET,FACT_SALES,0,0,SUCCESS,FACT_SALES geleegd
+2026-06-30 22:41:43,DWH,DWH_RESET,FACT_RETURNS,0,0,SUCCESS,FACT_RETURNS geleegd
+2026-06-30 22:41:43,DWH,DWH_RESET,FACT_SATISFACTION,0,0,SUCCESS,FACT_SATISFACTION geleegd
+2026-06-30 22:41:43,DWH,DWH_RESET,DIM_DATE,0,0,SUCCESS,DIM_DATE geleegd
+2026-06-30 22:41:43,DWH,DWH_RESET,DIM_PRODUCT,0,0,SUCCESS,DIM_PRODUCT geleegd
+2026-06-30 22:41:43,DWH,DWH_RESET,DIM_CUSTOMER,0,0,SUCCESS,DIM_CUSTOMER geleegd
+2026-06-30 22:41:43,DWH,DWH_RESET,DIM_STAFF,0,0,SUCCESS,DIM_STAFF geleegd
+2026-06-30 22:41:43,DWH,DWH_RESET,DIM_SALES_BRANCH,0,0,SUCCESS,DIM_SALES_BRANCH geleegd
+2026-06-30 22:41:43,DWH,DWH_RESET,DIM_ORDER_METHOD,0,0,SUCCESS,DIM_ORDER_METHOD geleegd
+2026-06-30 22:41:43,DWH,DWH_RESET,DIM_RETURN_REASON,0,0,SUCCESS,DIM_RETURN_REASON geleegd
+2026-06-30 22:41:43,DWH,DWH_RESET,DIM_SATISFACTION_TYPE,0,0,SUCCESS,DIM_SATISFACTION_TYPE geleegd
+2026-06-30 22:41:44,DWH,order_header;returned_item;satisfaction,DIM_DATE,11918,1001,SUCCESS,DIM_DATE ingeladen met unieke datums uit source tabellen
+2026-06-30 22:41:44,DWH,product;product_type;product_line,DIM_PRODUCT,282,115,SUCCESS,DIM_PRODUCT ingeladen met unieke producten uit source tabellen
+2026-06-30 22:41:44,DWH,retailer_site;customer;customer_store;customer_type;customer_headquarters;customer_segment;crm_country;sales_territory,DIM_CUSTOMER,2638,391,SUCCESS,DIM_CUSTOMER ingeladen met unieke customers uit source tabellen
+2026-06-30 22:41:44,DWH,sales_staff;sales_representative,DIM_STAFF,396,102,SUCCESS,DIM_STAFF ingeladen met unieke staff uit source tabellen
+2026-06-30 22:41:44,DWH,sales_branch;country;crm_country;sales_territory,DIM_SALES_BRANCH,134,25,SUCCESS,DIM_SALES_BRANCH ingeladen met unieke sales branches uit source tabellen
+2026-06-30 22:41:44,DWH,order_method,DIM_ORDER_METHOD,14,14,SUCCESS,DIM_ORDER_METHOD ingeladen met unieke order methods uit source tabel
+2026-06-30 22:41:44,DWH,return_reason,DIM_RETURN_REASON,10,10,SUCCESS,DIM_RETURN_REASON ingeladen met unieke return reasons uit source tabel
+2026-06-30 22:41:44,DWH,satisfaction_type,DIM_SATISFACTION_TYPE,10,10,SUCCESS,DIM_SATISFACTION_TYPE ingeladen met unieke satisfaction types uit source tabel
+2026-06-30 22:41:45,DWH,order_header;order_details,FACT_SALES,91916,327920,SUCCESS,FACT_SALES ingeladen met sales feiten uit source tabellen
+2026-06-30 22:41:45,DWH,returned_item;order_header;order_details,FACT_RETURNS,93296,5520,SUCCESS,FACT_RETURNS ingeladen met return feiten uit source tabellen
+2026-06-30 22:41:45,DWH,satisfaction,FACT_SATISFACTION,602,1204,SUCCESS,FACT_SATISFACTION ingeladen met satisfaction feiten uit source tabel
